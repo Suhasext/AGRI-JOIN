@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="151" height="144" viewBox="0 0 151 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Subtle field contours" clip-path="url(#clip0_0_13)">
+<path id="Vector" d="M151 18C100.333 24 71 41.3333 63 70C55 98.6667 34 123.333 0 144H151V18Z" fill="#1B4B36"/>
+<path id="Vector_2" d="M151 48C113.667 56.6667 92.3333 71.3333 87 92C81.6667 112.667 63 130 31 144M151 79C124.333 85 108.333 95.6667 103 111C97.6667 126.333 86 137.333 68 144M151 105C135 109 123 122 115 144" stroke-width="2" stroke="#42745A"/>
+<path id="Vector_3" d="M126 43C132.627 43 138 37.6274 138 31C138 24.3726 132.627 19 126 19C119.373 19 114 24.3726 114 31C114 37.6274 119.373 43 126 43Z" fill="#D7A46E" fill-opacity="0.65"/>
+</g>
+<defs>
+<clipPath id="clip0_0_13">
+<rect width="151" height="144" fill="white"/>
+</clipPath>
+</defs>
+</svg>

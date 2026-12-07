@@ -1,0 +1,77 @@
+/* Design tokens taken from the AgriJoin Figma file (cG69WDx0fZk01HuFJ5rIdU). */
+:root {
+  /* Surfaces */
+  --color-bg: #f7f8f3;
+  --color-surface: #ffffff;
+  --color-surface-logo: #fdfdfd;
+  --color-banner: #123a2a;
+  --color-banner-text: #e3f1e8;
+
+  /* Text */
+  --color-text: #172b22;
+  --color-text-strong: #173d2c;
+  --color-text-muted: #46594f;
+
+  /* Borders */
+  --color-border: #d7e1d9;
+  --color-border-card: #d1dbd4;
+  --color-border-input: #a9b9af;
+  --color-divider: #d1dfd0;
+
+  /* Farmer (green) palette */
+  --farmer-primary: #18553a;
+  --farmer-tint: #e5f1e8;
+  --farmer-check: #607463;
+  --farmer-title: #202c21;
+
+  /* Labourer (orange) palette */
+  --labourer-primary: #a74420;
+  --labourer-accent: #c75f27;
+  --labourer-surface: #f4efea;
+  --labourer-tint: #fff4eb;
+  --labourer-tint-border: #e8c6b3;
+  --labourer-badge: #fde4d0;
+  --labourer-wage: #a03e1b;
+  --labourer-wage-unit: #7c4e3a;
+
+  /* Status */
+  --status-open-bg: #e5f1e8;
+  --status-open-text: #18553a;
+  --status-open-on-dark-bg: #dff8e6;
+  --status-open-on-dark-text: #32643a;
+  --status-pending-bg: #fbf2ca;
+  --status-pending-text: #794c18;
+  --status-error: #b3261e;
+  --status-error-bg: #fdecea;
+  --rating: #895220;
+  --demo-bg: #fbf2ca;
+  --demo-text: #5e3b10;
+
+  /* Shape */
+  --radius-sm: 11px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 22px;
+  --shadow-card: 0 3px 10px rgba(18, 41, 27, 0.07);
+  --shadow-dialog: 0 12px 36px rgba(20, 41, 26, 0.2);
+
+  /* Layout */
+  --screen-max: 480px;
+  --gutter: 20px;
+  --touch: 44px;
+  --control-h: 56px;
+
+  --font: 'Inter', 'Noto Sans Kannada', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Active-role accent; overridden by [data-role] on the app shell. */
+  --accent: var(--farmer-primary);
+  --accent-tint: var(--farmer-tint);
+  --accent-tint-border: var(--color-border);
+}
+
+[data-role='labourer'] {
+  --accent: var(--labourer-primary);
+  --accent-tint: var(--labourer-tint);
+  --accent-tint-border: var(--labourer-tint-border);
+}
